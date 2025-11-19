@@ -1,0 +1,34 @@
+﻿<Window x:Class="TP15.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="TP15 - Динамические объекты" Height="600" Width="800"
+        MouseDown="Window_MouseDown">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Canvas x:Name="MainCanvas" Grid.Row="0" Background="LightGray">
+
+        </Canvas>
+
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10" Background="White">
+            <Button x:Name="CreateGarlandBtn" Content="Создать гирлянду" Click="CreateGarlandBtn_Click" Margin="5" Padding="10,5"/>
+
+
+            <Button x:Name="MoveUpBtn" Content="↑" Click="MoveUpBtn_Click" Margin="5" Width="40" Height="40" FontSize="16" FontWeight="Bold"/>
+            <Button x:Name="MoveDownBtn" Content="↓" Click="MoveDownBtn_Click" Margin="5" Width="40" Height="40" FontSize="16" FontWeight="Bold"/>
+            <Button x:Name="MoveLeftBtn" Content="←" Click="MoveLeftBtn_Click" Margin="5" Width="40" Height="40" FontSize="16" FontWeight="Bold"/>
+            <Button x:Name="MoveRightBtn" Content="→" Click="MoveRightBtn_Click" Margin="5" Width="40" Height="40" FontSize="16" FontWeight="Bold"/>
+
+
+            <Button x:Name="ChangeColorsBtn" Content="Сменить цвета" Click="ChangeColorsBtn_Click" Margin="5" Padding="10,5"/>
+
+
+            <Button x:Name="ClearBtn" Content="Очистить" Click="ClearBtn_Click" Margin="5" Padding="10,5" Background="LightCoral"/>
+        </StackPanel>
+    </Grid>
+</Window>
